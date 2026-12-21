@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/magic%20smoke-included-cc493a" alt="Magic smoke included">
 </p>
 
+<p align="center">
+  <b>English</b> · <a href="README.ru.md">Русский</a>
+</p>
+
 <h3 align="center">One reactor. Twelve workshops. Who turned on the mill?</h3>
 
 <p align="center">

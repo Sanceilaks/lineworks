@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CBC",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "B": {
+      "item": "lineworks:traverse"
+    },
+    "C": {
+      "item": "lineworks:hv_bushing"
+    }
+  },
+  "result": {
+    "id": "lineworks:traverse_ehv"
+  }
+}

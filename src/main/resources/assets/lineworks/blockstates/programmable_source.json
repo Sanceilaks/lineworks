@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "lineworks:block/programmable_source"
+    }
+  }
+}

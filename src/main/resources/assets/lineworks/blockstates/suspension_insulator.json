@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "facing=north": {
+      "y": 0,
+      "model": "lineworks:block/suspension_insulator"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "lineworks:block/suspension_insulator"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "lineworks:block/suspension_insulator"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "lineworks:block/suspension_insulator"
+    },
+    "facing=up": {
+      "model": "lineworks:block/suspension_insulator"
+    },
+    "facing=down": {
+      "model": "lineworks:block/suspension_insulator"
+    }
+  }
+}

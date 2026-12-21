@@ -1,0 +1,6 @@
+{
+  "parent": "lineworks:block/terminal_mv",
+  "textures": {
+    "indicator": "lineworks:block/grid_terminal_both"
+  }
+}

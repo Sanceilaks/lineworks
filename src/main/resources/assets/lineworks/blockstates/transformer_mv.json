@@ -1,0 +1,84 @@
+{
+  "variants": {
+    "facing=north,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 0
+    },
+    "facing=north,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 0
+    },
+    "facing=east,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 90
+    },
+    "facing=east,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 90
+    },
+    "facing=south,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 180
+    },
+    "facing=south,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 180
+    },
+    "facing=west,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 270
+    },
+    "facing=west,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 270
+    },
+    "facing=up,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 0
+    },
+    "facing=up,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 0
+    },
+    "facing=down,mast=0,step_up=true": {
+      "model": "lineworks:block/transformer_mv",
+      "y": 0
+    },
+    "facing=down,mast=0,step_up=false": {
+      "model": "lineworks:block/transformer_mv_down",
+      "y": 0
+    },
+    "mast=1,step_up=true": {
+      "model": "lineworks:block/transformer_mv_hv",
+      "y": 0
+    },
+    "mast=1,step_up=false": {
+      "model": "lineworks:block/transformer_mv_hv_down",
+      "y": 0
+    },
+    "mast=2,step_up=true": {
+      "model": "lineworks:block/transformer_mv_hv",
+      "y": 90
+    },
+    "mast=2,step_up=false": {
+      "model": "lineworks:block/transformer_mv_hv_down",
+      "y": 90
+    },
+    "mast=3,step_up=true": {
+      "model": "lineworks:block/transformer_mv_hv",
+      "y": 180
+    },
+    "mast=3,step_up=false": {
+      "model": "lineworks:block/transformer_mv_hv_down",
+      "y": 180
+    },
+    "mast=4,step_up=true": {
+      "model": "lineworks:block/transformer_mv_hv",
+      "y": 270
+    },
+    "mast=4,step_up=false": {
+      "model": "lineworks:block/transformer_mv_hv_down",
+      "y": 270
+    }
+  }
+}

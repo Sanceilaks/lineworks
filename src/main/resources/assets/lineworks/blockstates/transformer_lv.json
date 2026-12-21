@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=north,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 0
+    },
+    "facing=north,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 0
+    },
+    "facing=east,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 90
+    },
+    "facing=east,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 90
+    },
+    "facing=south,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 180
+    },
+    "facing=south,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 180
+    },
+    "facing=west,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 270
+    },
+    "facing=west,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 270
+    },
+    "facing=up,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 0
+    },
+    "facing=up,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 0
+    },
+    "facing=down,step_up=true": {
+      "model": "lineworks:block/transformer_lv",
+      "y": 0
+    },
+    "facing=down,step_up=false": {
+      "model": "lineworks:block/transformer_lv_down",
+      "y": 0
+    }
+  }
+}

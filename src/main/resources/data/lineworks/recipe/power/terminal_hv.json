@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_new_age"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createnuclear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "MBM",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "create_new_age:overcharged_gold"
+    },
+    "M": {
+      "item": "createnuclear:steel_ingot"
+    },
+    "B": {
+      "item": "lineworks:terminal_mv"
+    }
+  },
+  "result": {
+    "id": "lineworks:terminal_hv",
+    "count": 1
+  }
+}

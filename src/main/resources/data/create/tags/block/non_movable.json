@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "lineworks:terminal",
+    "lineworks:insulator",
+    "lineworks:junction_box",
+    "lineworks:terminal_stand",
+    "lineworks:disconnect",
+    "lineworks:breaker",
+    "lineworks:suspension_insulator",
+    "lineworks:traverse",
+    "lineworks:transformer_lv",
+    "lineworks:transformer_mv"
+  ]
+}

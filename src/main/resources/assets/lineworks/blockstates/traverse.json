@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "facing=north,mast=0": {
+      "y": 0,
+      "model": "lineworks:block/traverse"
+    },
+    "facing=east,mast=0": {
+      "y": 90,
+      "model": "lineworks:block/traverse"
+    },
+    "facing=south,mast=0": {
+      "y": 180,
+      "model": "lineworks:block/traverse"
+    },
+    "facing=west,mast=0": {
+      "y": 270,
+      "model": "lineworks:block/traverse"
+    },
+    "facing=up,mast=0": {
+      "model": "lineworks:block/traverse"
+    },
+    "facing=down,mast=0": {
+      "model": "lineworks:block/traverse"
+    },
+    "mast=1": {
+      "model": "lineworks:block/traverse_hv",
+      "y": 0
+    },
+    "mast=2": {
+      "model": "lineworks:block/traverse_hv",
+      "y": 90
+    },
+    "mast=3": {
+      "model": "lineworks:block/traverse_hv",
+      "y": 180
+    },
+    "mast=4": {
+      "model": "lineworks:block/traverse_hv",
+      "y": 270
+    }
+  }
+}

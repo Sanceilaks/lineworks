@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "facing=north,open=false": {
+      "y": 0,
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=north,open=true": {
+      "y": 0,
+      "model": "lineworks:block/disconnect_mv_open"
+    },
+    "facing=east,open=false": {
+      "y": 90,
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=east,open=true": {
+      "y": 90,
+      "model": "lineworks:block/disconnect_mv_open"
+    },
+    "facing=south,open=false": {
+      "y": 180,
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=south,open=true": {
+      "y": 180,
+      "model": "lineworks:block/disconnect_mv_open"
+    },
+    "facing=west,open=false": {
+      "y": 270,
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=west,open=true": {
+      "y": 270,
+      "model": "lineworks:block/disconnect_mv_open"
+    },
+    "facing=up,open=false": {
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=up,open=true": {
+      "model": "lineworks:block/disconnect_mv_open"
+    },
+    "facing=down,open=false": {
+      "model": "lineworks:block/disconnect_mv"
+    },
+    "facing=down,open=true": {
+      "model": "lineworks:block/disconnect_mv_open"
+    }
+  }
+}

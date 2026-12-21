@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createnuclear"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " I ",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "createnuclear:steel_ingot"
+    },
+    "I": {
+      "item": "lineworks:suspension_insulator"
+    }
+  },
+  "result": {
+    "id": "lineworks:traverse",
+    "count": 1
+  }
+}

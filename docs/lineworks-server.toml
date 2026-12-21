@@ -1,0 +1,311 @@
+[volts]
+	#Line voltage in V. Keep LV < MV < HV < EHV.
+	# Default: 8192.0
+	# Range: 1.0 ~ 65536.0
+	ehv = 8192.0
+	#Line voltage in V. Keep LV < MV < HV < EHV.
+	# Default: 512.0
+	# Range: 1.0 ~ 65536.0
+	mv = 512.0
+	#Line voltage in V. Keep LV < MV < HV < EHV.
+	# Default: 128.0
+	# Range: 1.0 ~ 65536.0
+	lv = 128.0
+	#Line voltage in V. Keep LV < MV < HV < EHV.
+	# Default: 2048.0
+	# Range: 1.0 ~ 65536.0
+	hv = 2048.0
+
+[lossPercentPer100Blocks]
+	#Percent lost over 100 blocks at rated current. Use 4.0 for 4%.
+	# Default: 4.0
+	# Range: 0.001 ~ 100.0
+	ehv = 4.0
+	#Percent lost over 100 blocks at rated current. Use 4.0 for 4%.
+	# Default: 24.0
+	# Range: 0.001 ~ 100.0
+	mv = 24.0
+	#Percent lost over 100 blocks at rated current. Use 4.0 for 4%.
+	# Default: 20.0
+	# Range: 0.001 ~ 100.0
+	lv = 20.0
+	#Percent lost over 100 blocks at rated current. Use 4.0 for 4%.
+	# Default: 35.0
+	# Range: 0.001 ~ 100.0
+	hv = 35.0
+
+[breaker]
+	#Sustained current divided by breaker setting. Higher ratios trip sooner.
+	# Default: 1.35
+	# Range: 1.001 ~ 100.0
+	tripRatio = 1.35
+	#Time constant for breaker heating and cooling in ticks.
+	# Default: 130
+	# Range: 1 ~ 72000
+	breakerTicks = 130
+	#Current multiple for an instant trip. Keep above tripRatio.
+	# Default: 5.0
+	# Range: 1.001 ~ 1000.0
+	instantRatio = 5.0
+	#Extra ticks before an upstream feeder trips.
+	# Default: 8
+	# Range: 0 ~ 1200
+	backupDelayTicks = 8
+
+[bench]
+	# Default: 20
+	# Range: 1 ~ 72000
+	pulseOffTicks = 20
+	# Default: 200
+	# Range: 2 ~ 72000
+	rampTicks = 200
+	#Bench pulse, random and ramp durations use game ticks.
+	# Default: 20
+	# Range: 1 ~ 72000
+	pulseOnTicks = 20
+	# Default: 20
+	# Range: 1 ~ 72000
+	randomTicks = 20
+
+[meter]
+	#Polling interval while the meter screen is open.
+	# Default: 5
+	# Range: 3 ~ 200
+	panelTicks = 5
+	# Default: 80
+	# Range: 2 ~ 1024
+	historyPoints = 80
+	#Maximum number of tracked blocks per player. History stays on the client.
+	# Default: 4
+	# Range: 1 ~ 32
+	maxTracked = 4
+	#Server sampling interval per tracked block. Short intervals increase traffic.
+	# Default: 20
+	# Range: 1 ~ 1200
+	trackingTicks = 20
+
+[equipment]
+	# Default: 40
+	# Range: 1 ~ 72000
+	idleNotifyTicks = 40
+	#Time in seconds to finish connecting a wire.
+	# Default: 120
+	# Range: 1 ~ 3600
+	selectionSeconds = 120
+	#Reserve refill per tick = tier rate divided by this value.
+	# Default: 16
+	# Range: 1 ~ 10000
+	refillDivisor = 16
+	#Ticks of running demand requested during startup.
+	# Default: 4
+	# Range: 1 ~ 128
+	motorStartTicks = 4
+	#Whole percent lost at each transformer or voltage-changing substation.
+	# Default: 1
+	# Range: 0 ~ 99
+	conversionLossPercent = 1
+	#Terminal and transformer storage in ticks of the configured FE/t rate.
+	# Default: 4
+	# Range: 1 ~ 128
+	bufferTicks = 4
+	#Use startup demand while stored FE covers at most this many ticks.
+	# Default: 2
+	# Range: 0 ~ 128
+	motorReserveTicks = 2
+
+[protection]
+	breaker = true
+	# Default: 48
+	# Range: 1 ~ 256
+	flashParticles = 48
+	# Default: 1.5
+	# Range: 0.0 ~ 16.0
+	explosionStrength = 1.5
+	explosions = true
+
+[ratedAmps]
+	#Rated current in A for heating and protection. Overload is allowed.
+	# Default: 80
+	# Range: 1 ~ 1000
+	ehv = 80
+	#Rated current in A for heating and protection. Overload is allowed.
+	# Default: 10
+	# Range: 1 ~ 1000
+	mv = 10
+	#Rated current in A for heating and protection. Overload is allowed.
+	# Default: 5
+	# Range: 1 ~ 1000
+	lv = 5
+	#Rated current in A for heating and protection. Overload is allowed.
+	# Default: 40
+	# Range: 1 ~ 1000
+	hv = 40
+
+[capacity]
+	# Default: 256
+	# Range: 1 ~ 512
+	ehv = 256
+	# Default: 64
+	# Range: 1 ~ 512
+	mv = 64
+	# Default: 32
+	# Range: 1 ~ 512
+	lv = 32
+	# Default: 128
+	# Range: 1 ~ 512
+	hv = 128
+
+[alerts]
+	# Default: 1.75
+	# Range: 1.0 ~ 100.0
+	sparkRatio = 1.75
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	emergencyRatio = 2.0
+	playWarnings = true
+	#Current / rating. Keep caution <= warning <= spark <= emergency.
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	cautionRatio = 1.25
+	# Default: 20
+	# Range: 1 ~ 1200
+	sparkIntervalTicks = 20
+	#Warning range in blocks around the wire endpoint.
+	# Default: 12
+	# Range: 0 ~ 128
+	warningRadius = 12
+	#Consecutive ticks above the warning threshold before alerts.
+	# Default: 6
+	# Range: 1 ~ 1200
+	warningDelayTicks = 6
+	# Default: 4
+	# Range: 1 ~ 64
+	sparkCount = 4
+	playSparks = true
+	# Default: 5
+	# Range: 1 ~ 1200
+	emergencyIntervalTicks = 5
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	warningRatio = 1.5
+	# Default: 100
+	# Range: 0 ~ 72000
+	warningCooldownTicks = 100
+	showWarnings = true
+	showSparks = true
+
+[rate]
+	# Default: 524288
+	# Range: 1 ~ 1000000
+	ehv = 524288
+	# Default: 4096
+	# Range: 1 ~ 1000000
+	mv = 4096
+	# Default: 512
+	# Range: 1 ~ 1000000
+	lv = 512
+	# Default: 65536
+	# Range: 1 ~ 1000000
+	hv = 65536
+
+[machine]
+	# Default: 20
+	# Range: 1 ~ 1200
+	thirdRetryTicks = 20
+	#Delays in ticks after a machine connection fails. The last delay repeats.
+	# Default: 1
+	# Range: 1 ~ 1200
+	firstRetryTicks = 1
+	# Default: 5
+	# Range: 1 ~ 1200
+	secondRetryTicks = 5
+	# Default: 40
+	# Range: 1 ~ 1200
+	repeatRetryTicks = 40
+
+[physics]
+	# Default: 2000
+	# Range: 50 ~ 50000
+	budgetMicros = 2000
+	# Default: 20.0
+	# Range: -50.0 ~ 60.0
+	ambientCelsius = 20.0
+	# Default: 0.0625
+	# Range: 0.001 ~ 100.0
+	joulesPerFE = 0.0625
+
+[thermal]
+	#Steady temperature rise above ambient at rated current, in degrees C.
+	# Default: 40.0
+	# Range: 0.01 ~ 1000.0
+	ratedRiseCelsius = 40.0
+	#Failure threshold under overload. Set above ambient plus rated rise.
+	# Default: 120.0
+	# Range: 1.0 ~ 5000.0
+	failureCelsius = 120.0
+	#Ticks to reach 63% of a temperature change. 20 ticks = 1 second.
+	# Default: 200
+	# Range: 1 ~ 72000
+	thermalTicks = 200
+
+[station]
+	#Maximum extra input as a percent of demand for wire losses. Zero disables compensation.
+	# Default: 100
+	# Range: 0 ~ 500
+	maxLossCompensationPercent = 100
+	#Storage in ticks of rated input. Keep burstTicks below storageTicks.
+	# Default: 40
+	# Range: 1 ~ 500
+	storageTicks = 40
+	# Default: 30
+	# Range: 0 ~ 99
+	lowPercent = 30
+	#Ignore small changes within this percent of the current order, capped by rate / deadbandDivisor.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	relativeDeadbandPercent = 0.5
+	#Maximum deadband is the input rate divided by this value.
+	# Default: 32
+	# Range: 1 ~ 10000
+	deadbandDivisor = 32
+	# Default: 80
+	# Range: 1 ~ 100
+	highPercent = 80
+	#Spread the buffer deficit or surplus over this many ticks.
+	# Default: 80
+	# Range: 1 ~ 72000
+	correctionTicks = 80
+	#Maximum increase per window = rate divided by this value.
+	# Default: 8
+	# Range: 1 ~ 10000
+	rampDivisor = 8
+	#Consecutive matching windows before changing the order.
+	# Default: 3
+	# Range: 1 ~ 100
+	confirmationWindows = 3
+	#Ticks per window for averaging substation demand.
+	# Default: 20
+	# Range: 1 ~ 1200
+	sampleTicks = 20
+	#Maximum output per tick as a multiple of input rate.
+	# Default: 4
+	# Range: 1 ~ 128
+	burstTicks = 4
+	#Buffer fill target. Set lowPercent < targetPercent < highPercent.
+	# Default: 50
+	# Range: 1 ~ 99
+	targetPercent = 50
+
+[span]
+	# Default: 256
+	# Range: 1 ~ 512
+	ehv = 256
+	# Default: 64
+	# Range: 1 ~ 512
+	mv = 64
+	# Default: 32
+	# Range: 1 ~ 512
+	lv = 32
+	# Default: 128
+	# Range: 1 ~ 512
+	hv = 128

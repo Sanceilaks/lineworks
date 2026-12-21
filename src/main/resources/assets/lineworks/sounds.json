@@ -1,0 +1,70 @@
+{
+  "knife_close": {
+    "subtitle": "subtitles.lineworks.knife_close",
+    "sounds": [
+      "lineworks:grid/knife_close_0",
+      "lineworks:grid/knife_close_1",
+      "lineworks:grid/knife_close_2"
+    ]
+  },
+  "knife_open": {
+    "subtitle": "subtitles.lineworks.knife_open",
+    "sounds": [
+      "lineworks:grid/knife_open_0",
+      "lineworks:grid/knife_open_1",
+      "lineworks:grid/knife_open_2"
+    ]
+  },
+  "breaker": {
+    "subtitle": "subtitles.lineworks.breaker",
+    "sounds": [
+      "lineworks:grid/breaker_0",
+      "lineworks:grid/breaker_1",
+      "lineworks:grid/breaker_2"
+    ]
+  },
+  "attach": {
+    "subtitle": "subtitles.lineworks.attach",
+    "sounds": [
+      "lineworks:grid/attach_0",
+      "lineworks:grid/attach_1",
+      "lineworks:grid/attach_2"
+    ]
+  },
+  "snip": {
+    "subtitle": "subtitles.lineworks.snip",
+    "sounds": [
+      "lineworks:grid/snip_0",
+      "lineworks:grid/snip_1",
+      "lineworks:grid/snip_2"
+    ]
+  },
+  "overload": {
+    "subtitle": "subtitles.lineworks.overload",
+    "sounds": [
+      "lineworks:grid/overload_0",
+      "lineworks:grid/overload_1",
+      "lineworks:grid/overload_2"
+    ]
+  },
+  "flashover": {
+    "subtitle": "subtitles.lineworks.flashover",
+    "sounds": [
+      "lineworks:grid/flashover_0",
+      "lineworks:grid/flashover_1",
+      "lineworks:grid/flashover_2"
+    ]
+  },
+  "transformer": {
+    "subtitle": "subtitles.lineworks.transformer",
+    "sounds": [
+      "lineworks:grid/transformer_0"
+    ]
+  },
+  "corona": {
+    "subtitle": "subtitles.lineworks.corona",
+    "sounds": [
+      "lineworks:grid/corona_0"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "PBP",
+    "IMI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "type": "lineworks:full_spool",
+      "voltage": "lv"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "M": {
+      "type": "lineworks:full_spool",
+      "voltage": "lv"
+    }
+  },
+  "result": {
+    "id": "lineworks:transformer_lv",
+    "count": 1
+  }
+}

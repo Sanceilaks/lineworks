@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createnuclear"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_new_age"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:mechanical_crafting",
+  "category": "misc",
+  "accept_mirrored": false,
+  "show_notification": false,
+  "pattern": [
+    "  S  ",
+    " SGS ",
+    "SGCGS",
+    " SGS ",
+    "  S  "
+  ],
+  "key": {
+    "S": {
+      "item": "createnuclear:steel_ingot"
+    },
+    "G": {
+      "item": "create_new_age:overcharged_gold"
+    },
+    "C": {
+      "type": "lineworks:full_spool",
+      "voltage": "hv"
+    }
+  },
+  "result": {
+    "id": "lineworks:ehv_spool",
+    "count": 1,
+    "components": {
+      "lineworks:wire_spool": {
+        "voltage": "ehv",
+        "meters": 256
+      }
+    }
+  }
+}

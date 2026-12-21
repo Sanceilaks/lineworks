@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "MBM",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:dried_kelp"
+    },
+    "M": {
+      "item": "create:brass_sheet"
+    },
+    "B": {
+      "item": "lineworks:disconnect"
+    }
+  },
+  "result": {
+    "id": "lineworks:disconnect_mv",
+    "count": 1
+  }
+}

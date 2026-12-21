@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createaddition"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "lineworks:empty_spool"
+    },
+    {
+      "item": "createaddition:copper_wire"
+    },
+    {
+      "item": "createaddition:copper_wire"
+    },
+    {
+      "item": "createaddition:copper_wire"
+    },
+    {
+      "item": "createaddition:copper_wire"
+    }
+  ],
+  "result": {
+    "id": "lineworks:copper_spool",
+    "count": 1,
+    "components": {
+      "lineworks:wire_spool": {
+        "voltage": "lv",
+        "meters": 32
+      }
+    }
+  }
+}

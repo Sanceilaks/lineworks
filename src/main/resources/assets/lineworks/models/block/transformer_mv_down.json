@@ -1,0 +1,6 @@
+{
+  "parent": "lineworks:block/transformer_mv",
+  "textures": {
+    "indicator": "lineworks:block/grid_transformer_down"
+  }
+}

@@ -1,0 +1,60 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm' version '2.2.21'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+group = 'dev.lineworks'
+version = '0.1.0'
+kotlin { jvmToolchain(21) }
+sourceSets {
+    circuitCheck {
+        kotlin.srcDir 'src/test/kotlin'
+        kotlin.include '**/physics/*Check.kt'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+    test.kotlin.exclude '**/physics/*Check.kt'
+}
+neoForge {
+    version = '21.1.268'
+    runs {
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        client { client() }
+    }
+    mods {
+        lineworks {
+            sourceSet sourceSets.main
+        }
+    }
+}
+repositories {
+    mavenCentral()
+    maven { url = 'https://thedarkcolour.github.io/KotlinForForge/' }
+}
+def ponderApi = tasks.register('extractPonder', Sync) {
+    from(zipTree('run/mods/create-1.21.1-6.0.10.jar')) {
+        include 'META-INF/jarjar/ponder-neoforge-*.jar'
+        eachFile { path = 'ponder.jar' }
+    }
+    into layout.buildDirectory.dir('ponder-api')
+}
+dependencies {
+    circuitCheckImplementation 'org.jetbrains.kotlin:kotlin-stdlib:2.2.21'
+    compileOnly files(layout.buildDirectory.file('ponder-api/ponder.jar')).builtBy(ponderApi)
+    implementation 'thedarkcolour:kotlinforforge-neoforge:5.7.0'
+    compileOnly files('run/mods/Jade-1.21.1-NeoForge-15.11.0.jar')
+}
+
+tasks.register('checkCircuit', JavaExec) {
+    group = 'verification'
+    dependsOn circuitCheckClasses
+    classpath = sourceSets.circuitCheck.runtimeClasspath
+    mainClass = 'dev.lineworks.power.physics.CircuitCheckKt'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    maxHeapSize = '256m'
+    if (project.hasProperty('benchmarkCircuit')) args 'benchmark'
+    if (project.hasProperty('reportLines')) args 'lines'
+}
+tasks.named('check') { dependsOn 'checkCircuit' }

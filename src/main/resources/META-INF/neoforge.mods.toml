@@ -1,0 +1,33 @@
+modLoader="kotlinforforge"
+loaderVersion="[5.7,6)"
+license="All rights reserved"
+
+[[mods]]
+modId="lineworks"
+version="0.1.0"
+displayName="Lineworks"
+description="Electrical grids, overhead lines, transformers and substations."
+
+[[dependencies.lineworks]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+
+[[dependencies.lineworks]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+
+[[dependencies.lineworks]]
+modId="jade"
+type="optional"
+versionRange="[15,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.lineworks]]
+modId="ponder"
+type="optional"
+versionRange="[1.0.82,)"
+ordering="AFTER"
+side="CLIENT"

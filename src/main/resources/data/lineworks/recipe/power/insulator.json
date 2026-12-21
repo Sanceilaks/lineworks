@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B B",
+    " N ",
+    "B B"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "lineworks:insulator",
+    "count": 4
+  }
+}

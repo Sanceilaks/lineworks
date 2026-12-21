@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "facing=north,mode=off": {
+      "y": 0,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=north,mode=from_machine": {
+      "y": 0,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=north,mode=to_machine": {
+      "y": 0,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=north,mode=both": {
+      "y": 0,
+      "model": "lineworks:block/terminal_mv_both"
+    },
+    "facing=east,mode=off": {
+      "y": 90,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=east,mode=from_machine": {
+      "y": 90,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=east,mode=to_machine": {
+      "y": 90,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=east,mode=both": {
+      "y": 90,
+      "model": "lineworks:block/terminal_mv_both"
+    },
+    "facing=south,mode=off": {
+      "y": 180,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=south,mode=from_machine": {
+      "y": 180,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=south,mode=to_machine": {
+      "y": 180,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=south,mode=both": {
+      "y": 180,
+      "model": "lineworks:block/terminal_mv_both"
+    },
+    "facing=west,mode=off": {
+      "y": 270,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=west,mode=from_machine": {
+      "y": 270,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=west,mode=to_machine": {
+      "y": 270,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=west,mode=both": {
+      "y": 270,
+      "model": "lineworks:block/terminal_mv_both"
+    },
+    "facing=up,mode=off": {
+      "x": 270,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=up,mode=from_machine": {
+      "x": 270,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=up,mode=to_machine": {
+      "x": 270,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=up,mode=both": {
+      "x": 270,
+      "model": "lineworks:block/terminal_mv_both"
+    },
+    "facing=down,mode=off": {
+      "x": 90,
+      "model": "lineworks:block/terminal_mv"
+    },
+    "facing=down,mode=from_machine": {
+      "x": 90,
+      "model": "lineworks:block/terminal_mv_from_machine"
+    },
+    "facing=down,mode=to_machine": {
+      "x": 90,
+      "model": "lineworks:block/terminal_mv_to_machine"
+    },
+    "facing=down,mode=both": {
+      "x": 90,
+      "model": "lineworks:block/terminal_mv_both"
+    }
+  }
+}

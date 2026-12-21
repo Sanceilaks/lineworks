@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    " I ",
+    " B "
+  ],
+  "key": {
+    "I": {
+      "item": "lineworks:insulator"
+    },
+    "B": {
+      "item": "minecraft:brick"
+    }
+  },
+  "result": {
+    "id": "lineworks:suspension_insulator",
+    "count": 2
+  }
+}

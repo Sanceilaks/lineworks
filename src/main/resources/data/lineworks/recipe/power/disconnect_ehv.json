@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CBC",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "B": {
+      "item": "lineworks:disconnect_hv"
+    },
+    "C": {
+      "item": "lineworks:hv_bushing"
+    }
+  },
+  "result": {
+    "id": "lineworks:disconnect_ehv"
+  }
+}

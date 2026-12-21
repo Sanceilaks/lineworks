@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <b>Русский</b>
+  <a href="README.md">English</a> · <b>Русский</b> · <a href="README.ru-mat.md">Русский-матерный</a>
 </p>
 
 <h3 align="center">Один реактор. Двенадцать цехов. Кто включил жернова?</h3>

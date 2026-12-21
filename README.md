@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.ru.md">Русский</a>
+  <b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.ru-mat.md">Русский-матерный</a>
 </p>
 
 <h3 align="center">One reactor. Twelve workshops. Who turned on the mill?</h3>

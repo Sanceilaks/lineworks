@@ -1,0 +1,29 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1001" height="246" viewBox="0 0 1001 246" role="img" aria-labelledby="name">
+<title id="name">Lineworks</title>
+<defs>
+<linearGradient id="c" x2="0" y2="1"><stop stop-color="#ffad0a"/><stop offset="1" stop-color="#de5813"/></linearGradient>
+<g id="tower">
+<path fill="#42627b" d="M-12 42H12V146H-12Z"/>
+<path fill="#152940" d="M-69 41H69V56H55L10 87H-10L-55 56H-69ZM-34 56L-12 71V56ZM34 56H12V71Z" fill-rule="evenodd"/>
+<path d="M-54 9V41M54 9V41" stroke="#42627b" stroke-width="10"/>
+<path d="M-68 20H-40M-68 32H-40M40 20H68M40 32H68" stroke="#058c86" stroke-width="8"/>
+<path d="M-63 7H-45M45 7H63" stroke="#de5813" stroke-width="10"/>
+</g></defs>
+<use xlink:href="#tower" x="125"/><use xlink:href="#tower" x="797"/>
+<g fill="none" stroke-width="8">
+<path d="M71 8Q390 133 743 8" stroke="#42627b"/>
+<path d="M179 8Q312 80 426 86M465 87Q650 90 851 8" stroke="#de5813"/>
+</g>
+<path fill="#ffad0a" d="M461 47L419 89H439L425 119L473 76H451Z"/>
+<path d="M416 69l-10 -10M469 104l10 10M474 61l9 -9" stroke="#ffad0a" stroke-width="7"/>
+<g fill="#152940" transform="translate(0 126)">
+<path d="M8 0H43V80H92V112H8Z"/>
+<path d="M107 0H143V112H107Z"/>
+<path d="M160 112V0H195L234 58V0H267V112H234L193 53V112Z"/>
+<path d="M284 0H373V28H318V42H364V68H318V84H373V112H284Z"/>
+<path fill="url(#c)" d="M382 0H418L430 66L449 13H474L491 66L504 0H540L513 112H478L461 66L444 112H409Z"/>
+<path fill-rule="evenodd" d="M565 0H630L651 21V91L630 112H565L544 91V21ZM584 29L578 35V77L584 83H611L617 77V35L611 29Z"/>
+<path fill-rule="evenodd" d="M666 112V0H739L762 23V56L744 74L769 112H730L709 78H700V112ZM700 28V51H722L728 45V34L722 28Z"/>
+<path d="M780 0H815V41L846 0H886L844 53L888 112H845L815 70V112H780Z"/>
+<path transform="translate(11 0)" d="M900 0H978V28H917V41H960L981 62V92L961 112H887V84H947V70H905L884 49V16Z"/>
+</g></svg>
